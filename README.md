@@ -1,42 +1,33 @@
 # 🚀 Space Quiz Website
 
-## 🌌 About the Project
-Space Quiz is an interactive educational website designed to help students explore and learn about the universe through fun and engaging quizzes.
+## 📌 About the Project
+Space Quiz Website is an interactive educational website designed to help students explore and improve their knowledge about space and the universe.
 
-Users can test their knowledge about planets, stars, galaxies, astronauts, and the solar system while improving their understanding of space.
+It provides an interesting way to learn about astronomy through a quiz-based learning experience.
 
 ## 🎯 Objectives
-- Make learning about space interesting.
-- Improve knowledge of astronomy.
-- Provide an interactive quiz experience.
-- Encourage students to explore the universe.
+- Improve knowledge about space.
+- Learn interesting facts about the universe.
+- Make education fun and interactive.
+- Encourage students to explore astronomy.
 
 ## ✨ Features
-- 🌍 Planet Quiz
-- ☀️ Solar System Quiz
-- ⭐ Stars and Galaxies Quiz
-- 🚀 Space Exploration Questions
-- 📝 Multiple-Choice Questions
-- 🏆 Instant Score Calculation
-- ⏱️ Quiz Timer
-- 📊 Performance Tracking
-- 🥇 Leaderboard
-- 📚 Correct Answers and Explanations
+- Space-related quiz questions.
+- Interactive quiz interface.
+- Questions about planets and the solar system.
+- User-friendly website design.
+- Educational learning experience.
 
 ## 🛠️ Technologies Used
 - HTML
-- CSS
-- JavaScript
-- Python (if used)
-- Flask (if used)
+- CSS (if included)
+- JavaScript (if included)
 
 ## 📂 Project Structure
 
 ```text
-Space-Quiz/
+Space-Quiz-Website/
 │
 ├── index.html
-├── style.css
-├── script.js
 ├── README.md
-└── images/
+└── LICENSE
